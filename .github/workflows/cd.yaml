@@ -57,7 +57,7 @@ jobs:
       - name: Checkout deploy repo
         uses: actions/checkout@v4
         with:
-          repository: onlydurodola/taskapp_deploy
+          repository: ts-a-devops/taskapp_deploy
           token: ${{ secrets.DEPLOY_REPO_TOKEN }}
       - name: Update FRONTEND_TAG and push
         run: |
